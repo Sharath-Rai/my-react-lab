@@ -1,0 +1,13 @@
+/* Default styles removed */
+
+.btn-purple {
+    background-color: #a855f7;
+    border-color: #a855f7;
+    color: white;
+}
+
+.btn-purple:hover {
+    background-color: #9333ea;
+    border-color: #9333ea;
+    color: white;
+}

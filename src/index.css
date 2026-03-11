@@ -1,0 +1,4 @@
+/* Default styles removed to allow Bootstrap to handle layout */
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
